@@ -1,0 +1,23 @@
+
+# Maven
+target/
+
+# Java compiled files
+*.class
+
+# VS Code
+.vscode/
+
+# IntelliJ / Eclipse
+.idea/
+.classpath
+.project
+.settings/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Environment and private configuration
+.env
+*.local
